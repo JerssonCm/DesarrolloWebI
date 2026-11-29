@@ -39,8 +39,8 @@ export interface UsuarioUpdate {
 })
 export class AuthService {
 
-  private apiUrl = 'http://localhost:8080/api/auth';
-  private usersUrl = 'http://localhost:8080/api/users';
+  private apiUrl = environment.apiUrl + '/auth';
+  private usersUrl = environment.apiUrl + '/users';
 
   constructor(private http: HttpClient) {}
 

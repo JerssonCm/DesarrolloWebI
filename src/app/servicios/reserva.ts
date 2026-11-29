@@ -2,6 +2,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { environment } from '../../environments/environment.development';
 
 export interface MiReservaVista {
   //interfaz para ver las reservas del usuario
@@ -59,7 +60,7 @@ export interface ReservaVista {
 })
 export class ReservaService {
 
-  private apiUrl = 'http://localhost:8080/api/reservas';
+  private apiUrl = environment.apiUrl + '/reservas';
 
   constructor(private http: HttpClient) {}
 
